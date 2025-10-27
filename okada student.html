@@ -1,0 +1,98 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Igbenidion University Okada - GST111 Portal</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url("70c5f2bc-6b07-470b-9a63-f0515c298ffa.png") no-repeat center center fixed;
+      background-size: cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: rgba(255, 255, 255, 0.9);
+      border-radius: 15px;
+      padding: 30px;
+      text-align: center;
+      width: 300px;
+      box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    h1 {
+      color: #002366;
+      margin-bottom: 20px;
+      font-size: 20px;
+    }
+
+    input {
+      display: block;
+      width: 90%;
+      margin: 10px auto;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #002366;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #1a4ed8;
+    }
+
+    #hackPage {
+      display: none;
+      text-align: center;
+      font-size: 24px;
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="container" id="loginPage">
+    <h1>Welcome to IGBENEDION UNIVERSITY GST111 PORTAL</h1>
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="text" id="studentId" placeholder="Student ID">
+    <input type="password" id="password" placeholder="">
+    <button onclick="login()">Login</button>
+  </div>
+
+  <div id="hackPage">
+    <p>⚠️ YOU HAVE BEEN HACKED ⚠️</p>
+  </div>
+
+  <script>
+    function login() {
+      const name = document.getElementById("name").value.trim();
+      const studentId = document.getElementById("studentId").value.trim();
+      const password = document.getElementById("password").value.trim();
+
+      if (!name || !studentId || !password) {
+        alert("Please fill in all fields before login.");
+        return;
+      }
+
+      document.getElementById("loginPage").style.display = "none";
+      document.getElementById("hackPage").style.display = "block";
+    }
+  </script>
+</body>
+</html>
